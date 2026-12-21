@@ -8,5 +8,7 @@
    https://www.youtube.com/watch?v=oKcYER9mwKQ
 # License
    This project is under 'GNU General Public License (GPL) Version 3' Licensing.
-    
-    
+
+## Author
+
+Built by [Yassine Castro](https://yassinecastro.com), Full Stack Engineer.
